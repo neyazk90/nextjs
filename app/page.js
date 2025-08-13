@@ -1,9 +1,11 @@
-import Image from "next/image";
-import Link from "next/link";
+import Image from 'next/image';
+import Link from 'next/link';
 
 export default function Home() {
   return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">  `1dSX12 WQ`
+    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
+      {' '}
+      `1dSX12 WQ`
       <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
         <Image
           className="dark:invert"
@@ -15,8 +17,18 @@ export default function Home() {
         />
         <ul>
           <li>
-            <Link href="/about" className="flex items-center gap-2 hover:underline hover:underline-offset-4">About</Link>
-            <Link href="/blogs" className="flex items-center gap-2 hover:underline hover:underline-offset-4">Blogs</Link>
+            <Link
+              href="/about"
+              className="flex items-center gap-2 hover:underline hover:underline-offset-4"
+            >
+              About
+            </Link>
+            <Link
+              href="/blogs"
+              className="flex items-center gap-2 hover:underline hover:underline-offset-4"
+            >
+              Blogs
+            </Link>
           </li>
         </ul>
       </main>

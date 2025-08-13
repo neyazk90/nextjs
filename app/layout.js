@@ -1,5 +1,5 @@
 // import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
+import './globals.css';
 
 // const geistSans = Geist({
 //   variable: "--font-geist-sans",
@@ -11,57 +11,50 @@ import "./globals.css";
 //   subsets: ["latin"],
 // });
 
-
-
-export const metadata ={
+export const metadata = {
   title: {
-    template: "%s | My App",
+    template: '%s | My App',
     default: 'My Demo App',
   },
 
-  description: "This is my app description",
+  description: 'This is my app description',
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
+    icon: '/favicon.ico',
+    shortcut: '/favicon.ico',
+    apple: '/apple-touch-icon.png',
   },
   openGraph: {
-    title: "My App",
-    description: "This is my app description",
-    url: "https://myapp.com",
-    siteName: "My App",
+    title: 'My App',
+    description: 'This is my app description',
+    url: 'https://myapp.com',
+    siteName: 'My App',
     images: [
       {
-        url: "/og-image.png",
+        url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: "My App OG Image",
+        alt: 'My App OG Image',
       },
     ],
-    locale: "en_US",
-    type: "website",
+    locale: 'en_US',
+    type: 'website',
   },
   twitter: {
-    card: "summary_large_image",
-    title: "My App",
-    description: "This is my app description",
-    images: ["/og-image.png"],
+    card: 'summary_large_image',
+    title: 'My App',
+    description: 'This is my app description',
+    images: ['/og-image.png'],
   },
   robots: {
     index: true,
     follow: true,
   },
-}
-
+};
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body
-        className={`antialiased`}
-      >
-        {children}
-      </body>
+      <body className={`antialiased`}>{children}</body>
     </html>
   );
 }

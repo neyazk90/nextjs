@@ -7,7 +7,7 @@ export const generateMetadata = async ({ params }) => {
 };
 
 export const dynamicParams = false; // Disable dynamic params for this page
-export const revalidate = 60 * 60 * 24 * 30 //for 1 month
+export const revalidate = 60 * 60 * 24 * 30; //for 1 month
 
 export async function generateStaticParams() {
   // const response = await fetch("https://jsonplaceholder.typicode.com/posts");
@@ -18,12 +18,12 @@ export async function generateStaticParams() {
   // }));
 
   return [
-    { blogID: "1" },
-    { blogID: "2" },
-    { blogID: "3" },
-    { blogID: "4" },
-    { blogID: "5" },
-  ]
+    { blogID: '1' },
+    { blogID: '2' },
+    { blogID: '3' },
+    { blogID: '4' },
+    { blogID: '5' },
+  ];
 }
 
 const BlogPageID = async ({ params }) => {
@@ -35,5 +35,5 @@ const BlogPageID = async ({ params }) => {
       <p>This is the blog page.</p>
     </div>
   );
-}
+};
 export default BlogPageID;
