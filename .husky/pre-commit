@@ -1,0 +1,6 @@
+echo "Runing Linting"
+
+npm run lint:staged
+
+echo "Linting Completed! woooo"
+
