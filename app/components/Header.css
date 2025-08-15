@@ -1,0 +1,15 @@
+.nav-list-container {
+    display: flex;
+    background-color: azure;
+    padding: 15px;
+    align-items: center;
+    a {
+        flex-grow: 1;
+    }
+    .no-underline {
+        text-decoration: none;
+        font-size: 30px;
+        font-weight: bold;
+    }
+}
+
